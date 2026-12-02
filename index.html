@@ -100,6 +100,67 @@
   .card p{margin:0;color:#2b3a3f}
   .stats .wrap{max-width:1120px}
   footer .wrap{display:flex;flex-direction:column}
+  .cat{margin:0 0 48px}
+  .cat-h{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--navy);font-size:1.5rem;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .brief .meta a{color:var(--navy);font-weight:600;text-decoration:none;margin-inline-end:14px;font-size:.9rem}
+  .brief .meta a:hover{color:var(--terra);text-decoration:underline}
+
+  /* ---- stylish pass ---- */
+  header{position:sticky;top:0;z-index:50;background:rgba(15,61,74,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06),0 8px 24px -16px rgba(0,0,0,.5)}
+  nav a{position:relative}
+  nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--lterra);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+  nav a:hover::after{transform:scaleX(1)}
+  nav a{border-bottom:none!important}
+  [lang="ar"] nav a::after{transform-origin:right}
+  .hero{background:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><path d='M0 60 H120 M60 0 V120' stroke='%23E3A184' stroke-opacity='.08'/></svg>"),
+      radial-gradient(800px 420px at 85% -10%, rgba(227,161,132,.28), transparent 60%),
+      radial-gradient(600px 360px at -10% 110%, rgba(184,74,43,.18), transparent 60%),
+      linear-gradient(160deg,#0F3D4A 0%,#0a2c36 100%);padding:104px 0 112px}
+  .hero h1{font-size:clamp(3rem,7vw,5.2rem);max-width:12ch;line-height:1}
+  .hero h1::after{content:"";display:block;width:64px;height:3px;background:var(--terra);margin-top:26px;border-radius:2px}
+  .hero p{font-size:1.25rem;color:#cfe0e5}
+  .hero .btn{font-size:1.02rem}
+  .stats{background:linear-gradient(180deg,#fbf7f1,var(--sand));border-bottom:none}
+  .stat b{font-size:2.4rem;background:linear-gradient(135deg,var(--navy),var(--terra));-webkit-background-clip:text;background-clip:text;color:transparent}
+  section#briefs{background:linear-gradient(180deg,#fff,#fbfbfa)}
+  section h2{font-size:2.8rem}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px}
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--terra)}
+  .cat{margin:0 0 56px}
+  .cat-h{display:flex;align-items:center;gap:14px;font-size:1.6rem;border-bottom:none;padding-bottom:0;margin-bottom:20px}
+  .cat-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .cat-h::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 5px rgba(184,74,43,.12);flex:none}
+  .briefs{gap:24px}
+  .brief{border:none;border-radius:16px;padding:30px 28px 24px;background:linear-gradient(180deg,#fff 0%,#fbfcfc 100%);box-shadow:0 1px 0 rgba(15,61,74,.06),0 12px 30px -22px rgba(15,61,74,.35)}
+  .brief::before{width:100%;height:3px;inset:0 0 auto 0}
+  .brief:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(15,61,74,.06),0 26px 44px -24px rgba(15,61,74,.45)}
+  .brief a{font-size:1.5rem}
+  .brief .tag{background:rgba(15,61,74,.07);color:var(--navy)}
+  .brief .meta{border-top:1px dashed var(--line)}
+  .brief .meta a{background:var(--sand);padding:6px 12px;border-radius:999px;font-size:.82rem;margin-inline-end:8px;display:inline-block}
+  .brief .meta a:hover{background:var(--navy);color:#fff;text-decoration:none}
+  #about{background:linear-gradient(180deg,var(--sand),#f3ece2)}
+  .card{border-top:none;border-radius:16px;background:#fff;box-shadow:0 1px 0 rgba(15,61,74,.06),0 12px 30px -22px rgba(15,61,74,.35);position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--terra),var(--lterra))}
+  #contact .box{background:linear-gradient(135deg,var(--navy),#0a2c36);border-radius:20px;padding:44px;position:relative;overflow:hidden}
+  #contact .box::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;border:1px solid rgba(227,161,132,.25);pointer-events:none}
+  footer{background:linear-gradient(180deg,#0a2c36,#071f27);padding:44px 0}
+  footer img{opacity:.95}
+  @media (max-width:720px){section h2{font-size:2.2rem}.hero h1{font-size:2.8rem}}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .hero-text{min-width:0}
+  .hero-map{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35));border-radius:18px}
+  @media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-map{max-width:520px;margin:0 auto}}
+  .map-sec{background:#fff;padding:72px 0 40px}
+  .map-frame{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(15,61,74,.45);border:1px solid var(--line)}
+  .map-frame iframe{display:block;width:100%;height:480px;border:0}
+  .map-note{margin:14px 0 0;font-size:.92rem}
+  .map-note a{color:var(--terra);font-weight:700}
+  .hero-map-frame{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.12);background:#0a2c36}
+  .hero-map-frame iframe{display:block;width:100%;height:460px;border:0}
+  .map-link{position:absolute;bottom:12px;inset-inline-end:12px;background:#fff;color:var(--navy);font-size:.82rem;font-weight:700;text-decoration:none;padding:7px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+  .map-link:hover{color:var(--terra)}
 </style>
 </head>
 <body>
@@ -119,11 +180,14 @@
 <main id="top">
   <div class="hero">
     <div class="wrap">
+      <div class="hero-text">
       <p class="eyebrow" style="color:var(--lterra)" data-en="Security briefs · Somalia and the Horn" data-ar="موجزات أمنية · الصومال والقرن الأفريقي">Security briefs · Somalia and the Horn</p>
       <h1 data-en="Clear bearings in a complex landscape." data-ar="اتجاهات واضحة في مشهد معقّد.">Clear bearings in a complex landscape.</h1>
       <p data-en="Bearings publishes security and policy analysis on Somalia and the Horn for officials, researchers and partners who need a reliable read of what is changing on the ground."
          data-ar="تنشر بيرينجز تحليلات أمنية وسياسية عن الصومال والقرن الأفريقي، لصانعي القرار والباحثين والشركاء الذين يحتاجون إلى قراءة موثوقة لما يتغير على الأرض.">Bearings publishes security and policy analysis on Somalia and the Horn for officials, researchers and partners who need a reliable read of what is changing on the ground.</p>
       <a class="btn" href="briefs/Bearings-Briefing-1-Dec-2026.pdf" data-en="Read the latest brief" data-ar="اقرأ أحدث موجز">Read the latest brief</a>
+      </div>
+      <div class="hero-map-frame"><iframe title="Google Map of Somalia and the Horn of Africa" src="https://www.google.com/maps?q=Somalia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a class="map-link" href="https://www.google.com/maps/search/Somalia" target="_blank" rel="noopener" data-en="Open in Google Maps" data-ar="فتح في خرائط جوجل">Open in Google Maps</a></div>
     </div>
   </div>
 
@@ -135,23 +199,41 @@
     </div>
   </div>
 
-  <section id="briefs">
+    <section id="briefs">
     <div class="wrap">
-      <p class="eyebrow" data-en="Briefs" data-ar="الموجزات">Briefs</p>
-      <h2 data-en="Latest briefs" data-ar="أحدث الموجزات">Latest briefs</h2>
+      <p class="eyebrow" data-en="Publications" data-ar="المنشورات">Publications</p>
+      <h2 data-en="Briefs and papers" data-ar="الموجزات والأوراق">Briefs and papers</h2>
+    <div class="cat">
+      <h3 class="cat-h" data-en="Security briefs" data-ar="موجزات أمنية">Security briefs</h3>
       <div class="briefs">
-        <article class="brief"><div><span class="tag" data-en="Briefing" data-ar="موجز">Briefing</span><a href="briefs/Bearings-Briefing-1-Dec-2026.pdf" data-en="Briefing, 1 December 2026" data-ar="موجز، ١ ديسمبر ٢٠٢٦">Briefing, 1 December 2026</a><small data-en="Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways." data-ar="مراجعة من أربع صفحات للاشتباكات والحوادث الأمنية حتى ٣٠ نوفمبر ٢٠٢٦، مع خريطة للحوادث وأبرز الاستنتاجات.">Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways.</small></div><div class="meta"><span>PDF · 4 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Security update" data-ar="تحديث أمني">Security update</span><a href="briefs/Bearings-Security-Update-30-Nov-2026.pdf" data-en="Security update, 30 November 2026" data-ar="تحديث أمني، ٣٠ نوفمبر ٢٠٢٦">Security update, 30 November 2026</a><small data-en="What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights." data-ar="ما الذي تغير في وسط جنوب الصومال من ٢٥ إلى ٣٠ نوفمبر، وما يجب مراقبته في ديسمبر، وأوزان السيناريوهات.">What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights.</small></div><div class="meta"><span>PDF · 4 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Analysis" data-ar="تحليل">Analysis</span><a href="briefs/Al-Shabaab-Trajectory-to-2030-EN.pdf" data-en="Al-Shabaab: trajectory to 2030" data-ar="حركة الشباب: المسار حتى ٢٠٣٠">Al-Shabaab: trajectory to 2030</a><small data-en="Scenarios for the group’s trajectory to 2030 and what would shift them." data-ar="سيناريوهات مسار الحركة حتى ٢٠٣٠ وما الذي قد يغيّرها.">Scenarios for the group’s trajectory to 2030 and what would shift them.</small></div><div class="meta"><span>PDF · 9 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Paper" data-ar="ورقة">Paper</span><a href="briefs/The-Negotiated-Hinterland-EN.pdf" data-en="The negotiated hinterland" data-ar="الريف المتفاوَض عليه">The negotiated hinterland</a><small data-en="How authority is negotiated in Somalia’s hinterland and what that means for policy." data-ar="كيف تُتفاوض السلطة في الريف الصومالي وما يعنيه ذلك للسياسات.">How authority is negotiated in Somalia’s hinterland and what that means for policy.</small></div><div class="meta"><span>PDF · 8 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Policy brief" data-ar="موجز سياسات">Policy brief</span><a href="briefs/Closing-the-Vacuum-Policy-Brief-12-Nov-2026.pdf" data-en="Closing the vacuum: policy brief" data-ar="سد الفراغ: موجز سياسات">Closing the vacuum: policy brief</a><small data-en="Policy options for filling local governance gaps." data-ar="خيارات سياسية لسد فجوات الحوكمة المحلية.">Policy options for filling local governance gaps.</small></div><div class="meta"><span>PDF · 4 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Briefing" data-ar="موجز">Briefing</span><a href="briefs/Bearings-Thin-Lines-15-Nov-2026.pdf" data-en="Thin lines, 15 November 2026" data-ar="خطوط رفيعة، ١٥ نوفمبر ٢٠٢٦">Thin lines, 15 November 2026</a><small data-en="A compact review of fragile lines of control and their security implications." data-ar="مراجعة مختصرة لخطوط السيطرة الهشة وتداعياتها الأمنية.">A compact review of fragile lines of control and their security implications.</small></div><div class="meta"><span>PDF · 5 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Profile" data-ar="ملف">Profile</span><a href="briefs/Bearings-Profile.pdf" data-en="Bearings profile" data-ar="ملف بيرينجز">Bearings profile</a><small data-en="Who Bearings is, what it covers and how it works with partners." data-ar="من هي بيرينجز، وما تغطيه، وكيف تعمل مع الشركاء.">Who Bearings is, what it covers and how it works with partners.</small></div><div class="meta"><span>PDF · 6 pp.</span><b>PDF</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي">Executive summary</span><a href="briefs/summaries/exec-summary-security-update-25-nov-2026.html" data-en="Executive summary: Running the gauntlet" data-ar="ملخص تنفيذي: تحديث أمني، ٢٥ نوفمبر">Executive summary: Running the gauntlet</a><small data-en="Ugandan column, Leego–Baledogle axis, Hiiraan front and the UAE–Bosaso rupture, 18–25 November." data-ar="Ugandan column, Leego–Baledogle axis, Hiiraan front and the UAE–Bosaso rupture, 18–25 November.">Ugandan column, Leego–Baledogle axis, Hiiraan front and the UAE–Bosaso rupture, 18–25 November.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-security-update-25-nov-2026.pdf" download data-en="Download PDF" data-ar="تنزيل PDF">Download PDF</a><b>EN</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي">Executive summary</span><a href="briefs/summaries/exec-summary-security-update-21-nov-2026.html" data-en="Executive summary: Pressure on every front" data-ar="ملخص تنفيذي: ضغط على كل الجبهات">Executive summary: Pressure on every front</a><small data-en="Al-Shabaab’s offensive, the US air campaign, the Moyale conflict and Somalia’s legitimacy crisis, 1–21 November." data-ar="Al-Shabaab’s offensive, the US air campaign, the Moyale conflict and Somalia’s legitimacy crisis, 1–21 November.">Al-Shabaab’s offensive, the US air campaign, the Moyale conflict and Somalia’s legitimacy crisis, 1–21 November.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-security-update-21-nov-2026.pdf" download data-en="Download PDF" data-ar="تنزيل PDF">Download PDF</a><b>EN</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Strategic assessment" data-ar="تقييم استراتيجي">Strategic assessment</span><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.html" data-en="Executive summary: Holding the line, losing the ground" data-ar="ملخص تنفيذي: الصمود والخسارة">Executive summary: Holding the line, losing the ground</a><small data-en="Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028." data-ar="Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028.">Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.pdf" download data-en="Download PDF" data-ar="تنزيل PDF">Download PDF</a><b>EN</b></div></article>
-        <article class="brief"><div><span class="tag" data-en="Analysis" data-ar="تحليل">Analysis</span><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.html" data-en="Executive summary: Rule without recognition" data-ar="ملخص تنفيذي: حكم بلا اعتراف">Executive summary: Rule without recognition</a><small data-en="Al-Shabaab and the jihadist debate: why it bends toward society rather than outward." data-ar="Al-Shabaab and the jihadist debate: why it bends toward society rather than outward.">Al-Shabaab and the jihadist debate: why it bends toward society rather than outward.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.pdf" download data-en="Download PDF" data-ar="تنزيل PDF">Download PDF</a><b>EN</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Briefing" data-ar="موجز">Briefing</span><a href="briefs/Bearings-Briefing-1-Dec-2026.pdf" data-en="Briefing, 1 December 2026" data-ar="موجز، ١ ديسمبر ٢٠٢٦">Briefing, 1 December 2026</a><small data-en="Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways." data-ar="مراجعة من أربع صفحات للاشتباكات والحوادث الأمنية حتى ٣٠ نوفمبر ٢٠٢٦، مع خريطة للحوادث وأبرز الاستنتاجات.">Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways.</small></div><div class="meta"><a href="briefs/Bearings-Briefing-1-Dec-2026.pdf" download>PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Security update" data-ar="تحديث أمني">Security update</span><a href="briefs/Bearings-Security-Update-30-Nov-2026.pdf" data-en="Security update, 30 November 2026" data-ar="تحديث أمني، ٣٠ نوفمبر ٢٠٢٦">Security update, 30 November 2026</a><small data-en="What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights." data-ar="ما الذي تغير في وسط جنوب الصومال من ٢٥ إلى ٣٠ نوفمبر، وما يجب مراقبته في ديسمبر، وأوزان السيناريوهات.">What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights.</small></div><div class="meta"><a href="briefs/Bearings-Security-Update-30-Nov-2026.pdf" download>PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Briefing" data-ar="موجز">Briefing</span><a href="briefs/Bearings-Thin-Lines-15-Nov-2026.pdf" data-en="Thin lines, 15 November 2026" data-ar="خطوط رفيعة، ١٥ نوفمبر ٢٠٢٦">Thin lines, 15 November 2026</a><small data-en="A compact review of fragile lines of control and their security implications." data-ar="مراجعة مختصرة لخطوط السيطرة الهشة وتداعياتها الأمنية.">A compact review of fragile lines of control and their security implications.</small></div><div class="meta"><a href="briefs/Bearings-Thin-Lines-15-Nov-2026.pdf" download>PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي">Executive summary</span><a href="briefs/summaries/exec-summary-security-update-25-nov-2026.html" data-en="Running the gauntlet (25 November)" data-ar="ملخص تنفيذي: تحديث أمني، ٢٥ نوفمبر">Running the gauntlet (25 November)</a><small data-en="Ugandan column, Leego–Baledogle axis, Hiiraan front and the UAE–Bosaso rupture, 18–25 November." data-ar="الرتل الأوغندي ومحور ليغو–بلدوغلي وجبهة هيران وقطيعة الإمارات–بوصاصو، ١٨–٢٥ نوفمبر.">Ugandan column, Leego–Baledogle axis, Hiiraan front and the UAE–Bosaso rupture, 18–25 November.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-security-update-25-nov-2026.html">Read</a><a href="briefs/summaries/exec-summary-security-update-25-nov-2026.pdf" download>PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي">Executive summary</span><a href="briefs/summaries/exec-summary-security-update-21-nov-2026.html" data-en="Pressure on every front (21 November)" data-ar="ملخص تنفيذي: ضغط على كل الجبهات">Pressure on every front (21 November)</a><small data-en="Al-Shabaab’s offensive, the US air campaign, the Moyale conflict and Somalia’s legitimacy crisis, 1–21 November." data-ar="هجوم حركة الشباب، والحملة الجوية الأمريكية، ونزاع مويالي، وأزمة شرعية الصومال، ١–٢١ نوفمبر.">Al-Shabaab’s offensive, the US air campaign, the Moyale conflict and Somalia’s legitimacy crisis, 1–21 November.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-security-update-21-nov-2026.html">Read</a><a href="briefs/summaries/exec-summary-security-update-21-nov-2026.pdf" download>PDF</a></div></article>
       </div>
+    </div>
+    <div class="cat">
+      <h3 class="cat-h" data-en="Strategic analysis" data-ar="تحليل استراتيجي">Strategic analysis</h3>
+      <div class="briefs">
+        <article class="brief"><div><span class="tag" data-en="Trajectory" data-ar="المسار">Trajectory</span><a href="briefs/Al-Shabaab-Trajectory-to-2030-EN.pdf" data-en="Al-Shabaab: trajectory to 2030" data-ar="حركة الشباب: المسار حتى ٢٠٣٠">Al-Shabaab: trajectory to 2030</a><small data-en="Scenarios for the group’s trajectory to 2030 and what would shift them." data-ar="سيناريوهات مسار الحركة حتى ٢٠٣٠ وما الذي قد يغيّرها.">Scenarios for the group’s trajectory to 2030 and what would shift them.</small></div><div class="meta"><a href="briefs/Al-Shabaab-Trajectory-to-2030-EN.pdf" download>EN PDF</a><a href="briefs/Al-Shabaab-Trajectory-to-2030-AR.pdf" download>AR PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي">Executive summary</span><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.html" data-en="Holding the line, losing the ground" data-ar="الصمود والخسارة: ملخص تنفيذي">Holding the line, losing the ground</a><small data-en="Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028." data-ar="تقييم صافٍ للجيش الصومالي وشركائه وحركة الشباب، مع سيناريوهات حتى نهاية ٢٠٢٨.">Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.html">Read</a><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.pdf" download>PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي">Executive summary</span><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.html" data-en="Rule without recognition" data-ar="حكم بلا اعتراف">Rule without recognition</a><small data-en="Al-Shabaab and the jihadist debate: why it bends toward society rather than outward." data-ar="حركة الشباب والجدل الجهادي: لماذا تنحني نحو المجتمع لا نحو الخارج.">Al-Shabaab and the jihadist debate: why it bends toward society rather than outward.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.html">Read</a><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.pdf" download>PDF</a></div></article>
+      </div>
+    </div>
+    <div class="cat">
+      <h3 class="cat-h" data-en="Policy briefs" data-ar="موجزات سياسات">Policy briefs</h3>
+      <div class="briefs">
+        <article class="brief"><div><span class="tag" data-en="Policy brief" data-ar="موجز سياسات">Policy brief</span><a href="briefs/Closing-the-Vacuum-Policy-Brief-12-Nov-2026.pdf" data-en="Closing the vacuum" data-ar="سد الفراغ">Closing the vacuum</a><small data-en="Policy options for filling local governance gaps." data-ar="خيارات سياسية لسد فجوات الحوكمة المحلية.">Policy options for filling local governance gaps.</small></div><div class="meta"><a href="briefs/Closing-the-Vacuum-Policy-Brief-12-Nov-2026.pdf" download>PDF</a></div></article>
+      </div>
+    </div>
+    <div class="cat">
+      <h3 class="cat-h" data-en="Papers and profiles" data-ar="أوراق وملفات تعريف">Papers and profiles</h3>
+      <div class="briefs">
+        <article class="brief"><div><span class="tag" data-en="Paper" data-ar="ورقة">Paper</span><a href="briefs/The-Negotiated-Hinterland-EN.pdf" data-en="The negotiated hinterland" data-ar="الريف المتفاوَض عليه">The negotiated hinterland</a><small data-en="How authority is negotiated in Somalia’s hinterland and what that means for policy." data-ar="كيف تُتفاوض السلطة في الريف الصومالي وما يعنيه ذلك للسياسات.">How authority is negotiated in Somalia’s hinterland and what that means for policy.</small></div><div class="meta"><a href="briefs/The-Negotiated-Hinterland-EN.pdf" download>EN PDF</a><a href="briefs/The-Negotiated-Hinterland-AR.pdf" download>AR PDF</a></div></article>
+        <article class="brief"><div><span class="tag" data-en="Profile" data-ar="ملف">Profile</span><a href="briefs/Bearings-Profile.pdf" data-en="Bearings profile" data-ar="ملف بيرينجز">Bearings profile</a><small data-en="Who Bearings is, what it covers and how it works with partners." data-ar="من هي بيرينجز، وما تغطيه، وكيف تعمل مع الشركاء.">Who Bearings is, what it covers and how it works with partners.</small></div><div class="meta"><a href="briefs/Bearings-Profile.pdf" download>PDF</a></div></article>
+      </div>
+    </div>
     </div>
   </section>
 
