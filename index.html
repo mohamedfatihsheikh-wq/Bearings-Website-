@@ -10,41 +10,96 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,6..72,500&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
 <style>
   :root{
-    --navy:#0F3D4A; --terra:#B84A2B; --lterra:#E3A184;
-    --ink:#172227; --paper:#FFFFFF; --grey:#F3F5F5;
+    --navy:#0F3D4A; --navy2:#0a2c36; --terra:#B84A2B; --lterra:#E3A184; --sand:#F6F1EA;
+    --ink:#172227; --mute:#5a6a70; --line:#e2e8ea; --grey:#F5F7F7; --white:#ffffff;
     --serif:"Newsreader", Georgia, serif;
     --sans:"Source Sans 3", system-ui, sans-serif;
   }
-  [lang="ar"]{ --sans:"IBM Plex Sans Arabic", "Noto Naskh Arabic", system-ui, sans-serif; --body:"Noto Naskh Arabic", serif; }
+  [lang="ar"]{ --sans:"IBM Plex Sans Arabic", "Noto Naskh Arabic", system-ui, sans-serif; }
+  [lang="ar"] p{ font-family:"Noto Naskh Arabic", serif; font-size:1.08rem }
   *{box-sizing:border-box}
-  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6}
-  [lang="ar"] body, [lang="ar"]{ font-family:var(--sans) }
-  [lang="ar"] p{ font-family:var(--body); font-size:1.08rem }
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:var(--navy)}
-  header{background:var(--navy);color:#fff}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-  .bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-  .bar img{height:54px;display:block}
-  nav a{color:#fff;text-decoration:none;margin-inline-start:22px;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
-  nav a:hover{color:var(--lterra)}
-  .lang{background:transparent;color:var(--lterra);border:1px solid var(--lterra);border-radius:4px;padding:6px 12px;font:inherit;cursor:pointer;margin-inline-start:22px}
-  .hero{background:var(--navy);color:#fff;padding:56px 0 72px}
-  .hero h1{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(2.2rem,5vw,3.6rem);margin:0 0 14px;line-height:1.15}
-  .hero p{font-size:1.15rem;max-width:640px;margin:0 0 26px;color:#dfeaec}
-  .btn{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;padding:12px 22px;border-radius:4px;font-weight:600;letter-spacing:.03em}
-  .btn:hover{background:#9c3c21}
-  section{padding:56px 0}
-  section h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:2rem;color:var(--navy);margin:0 0 16px}
-  .eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin:0 0 8px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
-  .card{background:var(--grey);border-top:3px solid var(--terra);padding:22px;border-radius:4px}
-  .card h3{margin:0 0 8px;font-size:1.15rem;color:var(--navy)}
-  .card p{margin:0;font-size:.98rem}
-  .brief{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid #dde3e5}
-  .brief small{color:#5a6a70}
-  .brief a{font-weight:600}
-  footer{background:var(--navy);color:#cfdde0;padding:36px 0;font-size:.92rem}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+  /* header */
+  header{background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .bar img{height:50px;display:block}
+  nav a{color:#e9f1f3;text-decoration:none;margin-inline-start:26px;font-size:.88rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding-bottom:4px;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--lterra);border-bottom-color:var(--lterra)}
+  .lang{background:transparent;color:var(--lterra);border:1px solid var(--lterra);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer;margin-inline-start:26px}
+  .lang:hover{background:var(--lterra);color:var(--navy)}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:
+      radial-gradient(900px 420px at 85% -10%, rgba(227,161,132,.22), transparent 60%),
+      linear-gradient(160deg, var(--navy) 0%, var(--navy2) 100%);
+    color:#fff;padding:88px 0 96px}
+  .hero::after{content:"";position:absolute;inset:auto -120px -160px auto;width:520px;height:520px;border-radius:50%;
+    border:1px solid rgba(227,161,132,.25);box-shadow:0 0 0 60px rgba(227,161,132,.05), 0 0 0 120px rgba(227,161,132,.03);pointer-events:none}
+  .hero .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lterra);margin:0 0 22px}
+  .hero .kicker::before{content:"";width:28px;height:2px;background:var(--lterra)}
+  .hero h1{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(2.6rem,6vw,4.4rem);margin:0 0 20px;line-height:1.05;max-width:14ch;letter-spacing:-.01em}
+  .hero p{font-size:1.2rem;max-width:620px;margin:0 0 34px;color:#d6e4e8}
+  .actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--terra);color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:700;letter-spacing:.02em;box-shadow:0 10px 24px -10px rgba(184,74,43,.7);transition:transform .15s,background .15s}
+  .btn:hover{background:#9c3c21;transform:translateY(-1px)}
+  .btn-ghost{color:#fff;text-decoration:none;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.35);font-weight:600}
+  .btn-ghost:hover{border-color:var(--lterra);color:var(--lterra)}
+
+  /* stats strip */
+  .stats{background:var(--sand);border-bottom:1px solid #eadfd2}
+  .stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .stat{padding:26px 22px;border-inline-start:1px solid #e3d7c8}
+  .stat:first-child{border-inline-start:none}
+  .stat b{display:block;font-family:var(--serif);font-size:2rem;color:var(--navy);line-height:1}
+  .stat span{font-size:.85rem;color:var(--mute);letter-spacing:.04em}
+
+  /* sections */
+  section{padding:80px 0}
+  .eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin:0 0 10px}
+  section h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:2.4rem;color:var(--navy);margin:0 0 28px;line-height:1.1}
+
+  /* briefs as cards */
+  #briefs{background:var(--white)}
+  .briefs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .brief{display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 1px 2px rgba(15,61,74,.04);transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
+  .brief::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--terra)}
+  .brief:hover{transform:translateY(-3px);box-shadow:0 18px 36px -22px rgba(15,61,74,.35);border-color:#cfd9dc}
+  .brief .tag{align-self:flex-start;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);background:var(--sand);padding:5px 10px;border-radius:999px}
+  .brief a{font-family:var(--serif);font-size:1.45rem;line-height:1.25;text-decoration:none;color:var(--navy);font-weight:500}
+  .brief a:hover{color:var(--terra);text-decoration:underline;text-underline-offset:4px}
+  .brief small{display:block;color:var(--mute);font-size:.96rem;margin-top:10px}
+  .brief .meta{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+  .brief .meta b{color:var(--terra);font-weight:700}
+
+  /* about and contact */
+  #about{background:var(--sand)}
+  #about p{max-width:720px;font-size:1.08rem;color:#2b3a3f}
+  #contact{background:var(--white)}
+  #contact .box{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center;justify-content:space-between;background:var(--navy);color:#fff;border-radius:16px;padding:34px 36px}
+  #contact .box p{margin:0;color:#d6e4e8}
+  #contact .box a{color:var(--lterra);font-weight:700;font-size:1.1rem;text-decoration:none}
+  #contact .box a:hover{text-decoration:underline}
+
+  footer{background:var(--navy2);color:#b9cbd0;padding:36px 0;font-size:.92rem}
   footer a{color:var(--lterra)}
+  @media (max-width:720px){
+    .bar{flex-wrap:wrap;gap:14px}
+    nav a{margin-inline-start:16px}
+    .stats .wrap{grid-template-columns:1fr}
+    .stat{border-inline-start:none;border-top:1px solid #e3d7c8}
+    .stat:first-child{border-top:none}
+    .hero{padding:64px 0 72px}
+  }
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+  .card{background:var(--white);border-radius:14px;padding:28px;border-top:3px solid var(--terra);box-shadow:0 1px 2px rgba(15,61,74,.05);transition:transform .2s,box-shadow .2s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -22px rgba(15,61,74,.35)}
+  .card h3{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.5rem;color:var(--navy);margin:0 0 10px}
+  .card p{margin:0;color:#2b3a3f}
+  .stats .wrap{max-width:1120px}
+  footer .wrap{display:flex;flex-direction:column}
 </style>
 </head>
 <body>
@@ -72,12 +127,27 @@
     </div>
   </div>
 
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>2</b><span data-en="Published briefs" data-ar="موجزات منشورة">Published briefs</span></div>
+      <div class="stat"><b>EN · AR</b><span data-en="Bilingual editions" data-ar="إصدارات ثنائية اللغة">Bilingual editions</span></div>
+      <div class="stat"><b>Somalia &amp; Horn</b><span data-en="Geographic focus" data-ar="النطاق الجغرافي">Geographic focus</span></div>
+    </div>
+  </div>
+
   <section id="briefs">
     <div class="wrap">
       <p class="eyebrow" data-en="Briefs" data-ar="الموجزات">Briefs</p>
       <h2 data-en="Latest briefs" data-ar="أحدث الموجزات">Latest briefs</h2>
-      <div class="brief"><div><a href="briefs/Bearings-Briefing-1-Dec-2026.pdf" data-en="Briefing, 1 December 2026" data-ar="موجز، ١ ديسمبر ٢٠٢٦">Briefing, 1 December 2026</a><br><small data-en="Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways." data-ar="مراجعة من أربع صفحات للاشتباكات والحوادث الأمنية حتى ٣٠ نوفمبر ٢٠٢٦، مع خريطة للحوادث وأبرز الاستنتاجات.">Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways.</small></div><small>PDF · EN / AR</small></div>
-      <div class="brief"><div><a href="briefs/Bearings-Security-Update-30-Nov-2026.pdf" data-en="Security update, 30 November 2026" data-ar="تحديث أمني، ٣٠ نوفمبر ٢٠٢٦">Security update, 30 November 2026</a><br><small data-en="What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights." data-ar="ما الذي تغير في وسط جنوب الصومال من ٢٥ إلى ٣٠ نوفمبر، وما يجب مراقبته في ديسمبر، وأوزان السيناريوهات.">What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights.</small></div><small>PDF · EN / AR</small></div>
+      <div class="briefs">
+        <article class="brief"><div><span class="tag" data-en="Briefing" data-ar="موجز">Briefing</span><a href="briefs/Bearings-Briefing-1-Dec-2026.pdf" data-en="Briefing, 1 December 2026" data-ar="موجز، ١ ديسمبر ٢٠٢٦">Briefing, 1 December 2026</a><small data-en="Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways." data-ar="مراجعة من أربع صفحات للاشتباكات والحوادث الأمنية حتى ٣٠ نوفمبر ٢٠٢٦، مع خريطة للحوادث وأبرز الاستنتاجات.">Four-page review of clashes and security incidents to 30 November 2026, with an incident map and takeaways.</small></div><div class="meta"><span>PDF · 4 pp.</span><b>PDF</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Security update" data-ar="تحديث أمني">Security update</span><a href="briefs/Bearings-Security-Update-30-Nov-2026.pdf" data-en="Security update, 30 November 2026" data-ar="تحديث أمني، ٣٠ نوفمبر ٢٠٢٦">Security update, 30 November 2026</a><small data-en="What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights." data-ar="ما الذي تغير في وسط جنوب الصومال من ٢٥ إلى ٣٠ نوفمبر، وما يجب مراقبته في ديسمبر، وأوزان السيناريوهات.">What changed in south-central Somalia from 25 to 30 November, what to watch in December, and scenario weights.</small></div><div class="meta"><span>PDF · 4 pp.</span><b>PDF</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Analysis" data-ar="تحليل">Analysis</span><a href="briefs/Al-Shabaab-Trajectory-to-2030-EN.pdf" data-en="Al-Shabaab: trajectory to 2030" data-ar="حركة الشباب: المسار حتى ٢٠٣٠">Al-Shabaab: trajectory to 2030</a><small data-en="Scenarios for the group’s trajectory to 2030 and what would shift them." data-ar="سيناريوهات مسار الحركة حتى ٢٠٣٠ وما الذي قد يغيّرها.">Scenarios for the group’s trajectory to 2030 and what would shift them.</small></div><div class="meta"><span>PDF · 9 pp.</span><b>PDF</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Paper" data-ar="ورقة">Paper</span><a href="briefs/The-Negotiated-Hinterland-EN.pdf" data-en="The negotiated hinterland" data-ar="الريف المتفاوَض عليه">The negotiated hinterland</a><small data-en="How authority is negotiated in Somalia’s hinterland and what that means for policy." data-ar="كيف تُتفاوض السلطة في الريف الصومالي وما يعنيه ذلك للسياسات.">How authority is negotiated in Somalia’s hinterland and what that means for policy.</small></div><div class="meta"><span>PDF · 8 pp.</span><b>PDF</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Policy brief" data-ar="موجز سياسات">Policy brief</span><a href="briefs/Closing-the-Vacuum-Policy-Brief-12-Nov-2026.pdf" data-en="Closing the vacuum: policy brief" data-ar="سد الفراغ: موجز سياسات">Closing the vacuum: policy brief</a><small data-en="Policy options for filling local governance gaps." data-ar="خيارات سياسية لسد فجوات الحوكمة المحلية.">Policy options for filling local governance gaps.</small></div><div class="meta"><span>PDF · 4 pp.</span><b>PDF</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Briefing" data-ar="موجز">Briefing</span><a href="briefs/Bearings-Thin-Lines-15-Nov-2026.pdf" data-en="Thin lines, 15 November 2026" data-ar="خطوط رفيعة، ١٥ نوفمبر ٢٠٢٦">Thin lines, 15 November 2026</a><small data-en="A compact review of fragile lines of control and their security implications." data-ar="مراجعة مختصرة لخطوط السيطرة الهشة وتداعياتها الأمنية.">A compact review of fragile lines of control and their security implications.</small></div><div class="meta"><span>PDF · 5 pp.</span><b>PDF</b></div></article>
+        <article class="brief"><div><span class="tag" data-en="Profile" data-ar="ملف">Profile</span><a href="briefs/Bearings-Profile.pdf" data-en="Bearings profile" data-ar="ملف بيرينجز">Bearings profile</a><small data-en="Who Bearings is, what it covers and how it works with partners." data-ar="من هي بيرينجز، وما تغطيه، وكيف تعمل مع الشركاء.">Who Bearings is, what it covers and how it works with partners.</small></div><div class="meta"><span>PDF · 6 pp.</span><b>PDF</b></div></article>
+      </div>
     </div>
   </section>
 
