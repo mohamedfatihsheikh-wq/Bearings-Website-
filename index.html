@@ -163,13 +163,13 @@
   .map-link:hover{color:var(--terra)}
   .map-credit{position:absolute;left:12px;bottom:10px;margin:0;font-size:.7rem;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:6px}
   /* map as hero background, text over a navy wash */
-  .hero{background:linear-gradient(90deg,rgba(10,44,54,.97) 0%,rgba(10,44,54,.88) 38%,rgba(10,44,54,.35) 75%,rgba(10,44,54,.25) 100%),url("assets/somalia-map-satellite.jpg") center 35%/cover no-repeat,#0a2c36!important;padding:120px 0 130px}
+  .hero{background:linear-gradient(90deg,rgba(10,44,54,.97) 0%,rgba(10,44,54,.88) 38%,rgba(10,44,54,.35) 75%,rgba(10,44,54,.25) 100%),url("assets/hero-earth-horn.jpg") center 45%/cover no-repeat,#0a2c36!important;padding:120px 0 130px}
   .hero::after{display:none}
   .hero .wrap{grid-template-columns:1fr}
   .hero-text{max-width:620px}
   @media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
   /* Arabic (RTL) fixes */
-  [lang="ar"] .hero{background:linear-gradient(270deg,rgba(10,44,54,.96) 0%,rgba(10,44,54,.82) 30%,rgba(10,44,54,.12) 62%,rgba(10,44,54,0) 100%),url("assets/somalia-map-satellite.jpg") center 35%/cover no-repeat,#0a2c36!important}
+  [lang="ar"] .hero{background:linear-gradient(270deg,rgba(10,44,54,.96) 0%,rgba(10,44,54,.82) 30%,rgba(10,44,54,.12) 62%,rgba(10,44,54,0) 100%),url("assets/hero-earth-horn.jpg") center 45%/cover no-repeat,#0a2c36!important}
   [lang="ar"] .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 40%,rgba(227,161,132,.10));pointer-events:none}
   [lang="ar"] .hero h1{font-family:"Noto Naskh Arabic",serif;font-style:normal;font-weight:700;line-height:1.3;font-size:clamp(2.2rem,5vw,3.4rem)}
   [lang="ar"] .brief .tag{display:table;margin-bottom:12px}
@@ -179,6 +179,18 @@
   footer{background:#0F3D4A!important}
   .foot-logo{height:52px!important;width:auto!important;max-width:280px;display:block;margin:0!important;object-fit:contain;border-radius:6px}
   footer p{margin:0!important}
+  .subscribe{background:linear-gradient(135deg,var(--terra),#8f3a1f);color:#fff;padding:64px 0}
+  .sub-inner{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .subscribe h2{color:#fff;margin-bottom:12px}
+  .subscribe .eyebrow{color:#ffe3d6}.subscribe .eyebrow::before{background:#ffe3d6}
+  .sub-text{margin:0;color:#ffe9e1}
+  .sub-form{display:flex;flex-wrap:wrap;gap:10px}
+  .sub-form input{flex:1 1 220px;padding:14px 18px;border-radius:999px;border:0;font:inherit;font-size:1rem;min-width:0}
+  .sub-form button{padding:14px 26px;border-radius:999px;border:0;background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+  .sub-form button:hover{background:#0a2c36}
+  .sub-form .privacy{flex:1 1 100%;margin:6px 0 0;font-size:.82rem;color:#ffe9e1}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  @media (max-width:800px){.sub-inner{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -263,6 +275,22 @@
         <div class="card"><h3 data-en="Politics and policy" data-ar="السياسة والسياسات العامة">Politics and policy</h3><p data-en="Federal relations, governance, public policy and the political economy of reform." data-ar="العلاقات الفدرالية، والحوكمة، والسياسات العامة، والاقتصاد السياسي للإصلاح.">Federal relations, governance, public policy and the political economy of reform.</p></div>
         <div class="card"><h3 data-en="Data" data-ar="البيانات">Data</h3><p data-en="Tracked indicators and event data, updated as sources become available." data-ar="مؤشرات وبيانات أحداث مُتابَعة، تُحدَّث كلما توفرت المصادر.">Tracked indicators and event data, updated as sources become available.</p></div>
       </div>
+    </div>
+  </section>
+
+  <section id="subscribe" class="subscribe">
+    <div class="wrap sub-inner">
+      <div>
+        <p class="eyebrow" data-en="Newsletter" data-ar="النشرة البريدية">Newsletter</p>
+        <h2 data-en="Get our briefs in your inbox" data-ar="وصلتك موجزاتنا في بريدك">Get our briefs in your inbox</h2>
+        <p class="sub-text" data-en="New briefs, executive summaries and updates on Somalia and the Horn. Unsubscribe at any time." data-ar="موجزات جديدة وملخصات تنفيذية وتحديثات عن الصومال والقرن الأفريقي. يمكنك إلغاء الاشتراك في أي وقت.">New briefs, executive summaries and updates on Somalia and the Horn. Unsubscribe at any time.</p>
+      </div>
+      <form class="sub-form" action="https://buttondown.com/api/emails/embed-subscribe/Bearings" method="post" target="_blank" rel="noopener">
+        <label class="sr" for="sub-email" data-en="Email address" data-ar="البريد الإلكتروني">Email address</label>
+        <input id="sub-email" type="email" name="email" required placeholder="you@example.org" data-en-placeholder="you@example.org" data-ar-placeholder="you@example.org">
+        <button type="submit" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+        <p class="privacy" data-en="We use your email only to send Bearings updates. See our privacy notice on Buttondown." data-ar="نستخدم بريدك الإلكتروني فقط لإرسال تحديثات بيرينجز.">We use your email only to send Bearings updates.</p>
+      </form>
     </div>
   </section>
 
