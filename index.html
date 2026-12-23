@@ -202,6 +202,34 @@
   .brief .thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin:0 0 16px;box-shadow:0 8px 20px -14px rgba(15,61,74,.6)}
   .brief{padding-top:20px}
 .thumb-link{display:block;line-height:0}.thumb-link:hover .thumb{opacity:.92}
+  /* Highlight: The Constituent Moment */
+  .hero .btn-ghost{display:inline-flex;align-items:center;gap:10px;margin-inline-start:12px;margin-top:10px;background:rgba(10,44,54,.35)}
+  .hero .btn-ghost .pill{background:var(--lterra);color:var(--navy);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
+  [lang="ar"] .hero .btn-ghost .pill{letter-spacing:0}
+  .highlight{padding:64px 0 8px;background:#fff}
+  .hl-card{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:52px;align-items:center;background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:18px;padding:46px 54px;box-shadow:0 30px 60px -36px rgba(15,61,74,.8)}
+  .hl-card::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 88% 12%,rgba(227,161,132,.16),transparent 46%);pointer-events:none}
+  .hl-cover{position:relative;z-index:1;display:block;line-height:0}
+  .hl-cover img{width:100%;height:auto;border-radius:4px;box-shadow:0 26px 44px -20px rgba(0,0,0,.85);transition:transform .2s}
+  .hl-cover:hover img{transform:translateY(-3px)}
+  .hl-text{position:relative;z-index:1;min-width:0}
+  .hl-text .eyebrow{color:var(--lterra);display:flex;align-items:center;gap:10px}
+  .hl-text .eyebrow::before{background:var(--lterra)}
+  .hl-text h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(2.3rem,4.6vw,3.5rem);line-height:1.04;color:#fff;margin:0 0 16px}
+  .hl-dek{font-family:var(--serif);font-size:1.22rem;line-height:1.5;color:#d6e4e8;margin:0 0 22px;max-width:640px}
+  .hl-points{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px;max-width:640px}
+  .hl-points li{position:relative;padding-inline-start:22px;color:#e9f1f3;line-height:1.5}
+  .hl-points li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--lterra)}
+  .hl-meta{font-size:.86rem;color:#a9c0c6;letter-spacing:.02em;margin:0 0 24px}
+  .hl-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
+  .hl-actions .btn-ghost{display:inline-flex;align-items:center}
+  .hl-alt{color:var(--lterra);font-weight:600;text-decoration:none;font-size:.95rem;margin-inline-start:4px}
+  .hl-alt:hover{text-decoration:underline}
+  [lang="ar"] .hl-text h2{font-family:"IBM Plex Sans Arabic",sans-serif;font-style:normal;font-weight:600;line-height:1.25}
+  [lang="ar"] .hl-dek,[lang="ar"] .hl-points li{font-family:"Noto Naskh Arabic",serif;font-size:1.12rem}
+  [lang="ar"] .hl-text .eyebrow,[lang="ar"] .hl-meta{letter-spacing:0}
+  @media (max-width:860px){.hl-card{grid-template-columns:1fr;gap:28px;padding:30px 24px}.hl-cover{max-width:210px}.highlight{padding:40px 0 0}
+    .hero .btn-ghost{margin-inline-start:0}}
 </style>
 </head>
 <body>
@@ -231,9 +259,34 @@
       <p data-en="Bearings publishes security and policy analysis on Somalia and the Horn for officials, researchers and partners who need a reliable read of what is changing on the ground."
          data-ar="تنشر بيرينجز تحليلات أمنية وسياسية عن الصومال والقرن الأفريقي، لصانعي القرار والباحثين والشركاء الذين يحتاجون إلى قراءة موثوقة لما يتغير على الأرض." data-so="Bearings waxay daabacdaa falanqayn amni iyo siyaasadeed oo ku saabsan Soomaaliya iyo Geeska Afrika, loogu talagalay saraakiisha, cilmi-baarayaasha iyo saaxiibbada u baahan aragti la isku halleyn karo oo ku saabsan isbeddellada dhulka ka socda.">Bearings publishes security and policy analysis on Somalia and the Horn for officials, researchers and partners who need a reliable read of what is changing on the ground.</p>
       <a class="btn" href="briefs/Bearings-Briefing-1-Dec-2026.pdf" data-en="Read the latest brief" data-ar="اقرأ أحدث موجز" data-so="Akhri warbixinta ugu dambeysay">Read the latest brief</a>
+      <a class="btn-ghost" href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026.html" data-ar-href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026-ar.html"><span class="pill" data-en="New" data-ar="جديد" data-so="Cusub">New</span><span data-en="The Constituent Moment" data-ar="اللحظة التأسيسية" data-so="Xilliga Aasaaska">The Constituent Moment</span></a>
       </div>
     </div>
   </div>
+
+  <section id="highlight" class="highlight" aria-labelledby="hl-title">
+    <div class="wrap">
+      <div class="hl-card">
+        <a class="hl-cover" href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026.html" data-ar-href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026-ar.html"><img src="assets/thumbs/outlook-17-dec-cover.jpg" data-ar-src="assets/thumbs/outlook-17-dec-cover-ar.jpg" width="800" height="1136" alt="Cover of The Constituent Moment" data-en="Cover of The Constituent Moment" data-ar="غلاف «اللحظة التأسيسية»" data-so="Jaldiga «Xilliga Aasaaska»"></a>
+        <div class="hl-text">
+          <p class="eyebrow" data-en="Highlight · Strategic outlook" data-ar="إصدار مميّز · استشراف استراتيجي" data-so="Warbixin gaar ah · Aragti istiraatiijiyadeed">Highlight · Strategic outlook</p>
+          <h2 id="hl-title" data-en="The Constituent Moment" data-ar="اللحظة التأسيسية" data-so="Xilliga Aasaaska">The Constituent Moment</h2>
+          <p class="hl-dek" data-en="Is Somalia&#39;s Third Republic dying? Seen from the palace, a bargain has broken. Seen from Waajid and Awdheegle, it was never made with the people." data-ar="هل تحتضر الجمهورية الثالثة في الصومال؟ من القصر، يبدو العقد متشظيًا. ومن واجد وأوطيغلي، يبدو هذا العقد منتفيًا من أساسه." data-so="Ma dhimanaysaa Jamhuuriyadda Saddexaad ee Soomaaliya? Marka laga eego madaxtooyada, heshiiskii hoggaamiyeyaasha ayaa jabay. Marka laga eego Waajid iyo Awdheegle, heshiis lala galay shacabka weligiis ma jirin.">Is Somalia&#39;s Third Republic dying? Seen from the palace, a bargain has broken. Seen from Waajid and Awdheegle, it was never made with the people.</p>
+          <ul class="hl-points">
+            <li data-en="The elite bargain has ruptured; the contract with the people was never made." data-ar="عقد النخب انكسر، والعقد الاجتماعي مع الشعب لم يُبرَم قط." data-so="Heshiiskii hoggaamiyeyaasha wuu jabay; heshiis bulsheed lala galo shacabkana weligii lama samayn.">The elite bargain has ruptured; the contract with the people was never made.</li>
+            <li data-en="To 2029, a hollow republic is most likely (~45%), then a settlement (~30%), mostly a re-division among elites, then a split (~25%)." data-ar="حتى ٢٠٢٩، الأرجح جمهورية مجوَّفة (نحو ٤٥٪)، ثم تسوية (نحو ٣٠٪) معظمها إعادة اقتسام بين النخب، ثم انقسام (نحو ٢٥٪)." data-so="Ilaa 2029, waxa ugu suurtagalsan jamhuuriyad madhan (~45%), kadib heshiis (~30%) oo inta badan ah dib-u-qaybsi hoggaamiyeyaal, kadib kala-qaybsanaan (~25%).">To 2029, a hollow republic is most likely (~45%), then a settlement (~30%), mostly a re-division among elites, then a split (~25%).</li>
+            <li data-en="The Waajid test: six questions any deal, budget or programme should answer yes to within a year." data-ar="اختبار واجد: ستة أسئلة ينبغي لأي اتفاق أو موازنة أو برنامج أن يجيب عنها بـ«نعم» خلال عام." data-so="Imtixaanka Waajid: lix su'aalood oo heshiis kasta, miisaaniyad kasta ama barnaamij kasta ay tahay inuu ugu jawaabo «haa» sannad gudihiis.">The Waajid test: six questions any deal, budget or programme should answer yes to within a year.</li>
+          </ul>
+          <p class="hl-meta" data-en="Revised edition · 17 December 2026 · 19 pages, 14 figures · English and Arabic" data-ar="طبعة منقّحة · ١٧ ديسمبر ٢٠٢٦ · ١٩ صفحة، ١٤ شكلًا · بالعربية والإنجليزية" data-so="Daabacaad la hagaajiyey · 17 Diseembar 2026 · 19 bog, 14 jaantus · Ingiriisi iyo Carabi">Revised edition · 17 December 2026 · 19 pages, 14 figures · English and Arabic</p>
+          <div class="hl-actions">
+            <a class="btn" href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026.html" data-ar-href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026-ar.html" data-en="Read the outlook" data-ar="اقرأ الاستشراف" data-so="Akhri warbixinta">Read the outlook</a>
+            <a class="btn-ghost" href="briefs/Bearings-Strategic-Outlook-Constituent-Moment-17-Dec-2026.pdf" data-ar-href="briefs/Bearings-Strategic-Outlook-Constituent-Moment-17-Dec-2026-AR.pdf" download data-en="Download PDF" data-ar="تحميل PDF" data-so="Soo deji PDF">Download PDF</a>
+            <a class="hl-alt" href="briefs/Bearings-Strategic-Outlook-Constituent-Moment-17-Dec-2026-AR.pdf" data-ar-href="briefs/Bearings-Strategic-Outlook-Constituent-Moment-17-Dec-2026.pdf" download data-en="النسخة العربية · PDF" data-ar="English · PDF" data-so="Nuqulka Carabiga · PDF">النسخة العربية · PDF</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <div class="stats">
     <div class="wrap">
@@ -267,6 +320,7 @@
     <div class="cat">
       <h3 class="cat-h" data-en="Strategic analysis" data-ar="تحليل استراتيجي" data-so="Falanqayn istiraatiijiyadeed">Strategic analysis</h3>
       <div class="briefs">
+        <article class="brief"><a class="thumb-link" href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026.html" data-ar-href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026-ar.html"><img class="thumb" src="assets/thumbs/outlook-17-dec.jpg" data-ar-src="assets/thumbs/outlook-17-dec-ar.jpg" alt="" loading="lazy"></a><div><span class="tag" data-en="Strategic outlook" data-ar="استشراف استراتيجي" data-so="Aragti istiraatiijiyadeed">Strategic outlook</span><a href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026.html" data-ar-href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026-ar.html" data-en="The Constituent Moment, 17 December 2026" data-ar="اللحظة التأسيسية، ١٧ ديسمبر ٢٠٢٦" data-so="Xilliga Aasaaska, 17 Diseembar 2026">The Constituent Moment, 17 December 2026</a><small data-en="Is the Third Republic dying? A reading of the board and of the people&#39;s side of the crisis, with vital signs, a 150-day calendar, scenarios to 2029 and what each actor should weigh." data-ar="هل تحتضر الجمهورية الثالثة؟ قراءة للرقعة ولجانب الشعب من الأزمة، مع المؤشرات الحيوية وتقويم الأيام الـ١٥٠ والسيناريوهات حتى ٢٠٢٩ وما ينبغي لكل فاعل أن يزنه." data-so="Ma dhimanaysaa Jamhuuriyadda Saddexaad? Akhris ku saabsan xaaladda guud iyo dhinaca shacabka ee dhibaatada, oo leh calaamadaha nolosha, jadwal 150 maalmood ah, xaaladaha suurtagalka ah ilaa 2029 iyo waxa ay tahay in dhinac kastaa ka fiirsado.">Is the Third Republic dying? A reading of the board and of the people&#39;s side of the crisis, with vital signs, a 150-day calendar, scenarios to 2029 and what each actor should weigh.</small></div><div class="meta"><a href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026.html">Read</a><a href="briefs/Bearings-Strategic-Outlook-Constituent-Moment-17-Dec-2026.pdf" download>EN PDF</a><a href="briefs/summaries/strategic-outlook-constituent-moment-17-dec-2026-ar.html">عربي</a><a href="briefs/Bearings-Strategic-Outlook-Constituent-Moment-17-Dec-2026-AR.pdf" download>AR PDF</a></div></article>
         <article class="brief"><a class="thumb-link" href="briefs/summaries/al-shabaab-trajectory-2030.html"><img class="thumb" src="assets/thumbs/chart-trajectory.svg" alt="" loading="lazy"></a><div><span class="tag" data-en="Trajectory" data-ar="المسار" data-so="Jihada socodka">Trajectory</span><a href="briefs/summaries/al-shabaab-trajectory-2030.html" data-en="Al-Shabaab: trajectory to 2030" data-ar="حركة الشباب: المسار حتى ٢٠٣٠" data-so="Al-Shabaab: jihada ilaa 2030">Al-Shabaab: trajectory to 2030</a><small data-en="Scenarios for the group’s trajectory to 2030 and what would shift them." data-ar="سيناريوهات مسار الحركة حتى ٢٠٣٠ وما الذي قد يغيّرها." data-so="Xaaladaha suurtagalka ah ee jihada kooxda ilaa 2030 iyo waxa beddeli kara.">Scenarios for the group’s trajectory to 2030 and what would shift them.</small></div><div class="meta"><a href="briefs/summaries/al-shabaab-trajectory-2030.html">Read</a><a href="briefs/Al-Shabaab-Trajectory-to-2030-EN.pdf" download>EN PDF</a><a href="briefs/Al-Shabaab-Trajectory-to-2030-AR.pdf" download>AR PDF</a></div></article>
         <article class="brief"><a class="thumb-link" href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.html"><img class="thumb" src="assets/thumbs/sna-split.svg" alt="" loading="lazy"></a><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي" data-so="Nuxurka Qormada">Executive summary</span><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.html" data-en="Holding the line, losing the ground" data-ar="الصمود والخسارة: ملخص تنفيذي" data-so="Xariiqda la haysto, dhulka la lumiyo">Holding the line, losing the ground</a><small data-en="Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028." data-ar="تقييم صافٍ للجيش الصومالي وشركائه وحركة الشباب، مع سيناريوهات حتى نهاية ٢٠٢٨." data-so="Qiimayn guud oo ku saabsan Ciidanka Xoogga Dalka Soomaaliyeed, saaxiibbadiisa iyo al-Shabaab, oo leh xaalado suurtagal ah ilaa dhammaadka 2028.">Net assessment of the Somali National Army, its partners and al-Shabaab, with scenarios to end-2028.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.html">Read</a><a href="briefs/summaries/exec-summary-strategic-assessment-sna-vs-as-nov-2026.pdf" download>PDF</a></div></article>
         <article class="brief"><a class="thumb-link" href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.html"><img class="thumb" src="assets/thumbs/rule.svg" alt="" loading="lazy"></a><div><span class="tag" data-en="Executive summary" data-ar="ملخص تنفيذي" data-so="Nuxurka Qormada">Executive summary</span><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.html" data-en="Rule without recognition" data-ar="حكم بلا اعتراف" data-so="Xukun aan aqoonsi lahayn">Rule without recognition</a><small data-en="Al-Shabaab and the jihadist debate: why it bends toward society rather than outward." data-ar="حركة الشباب والجدل الجهادي: لماذا تنحني نحو المجتمع لا نحو الخارج." data-so="Al-Shabaab iyo doodda jihaadiyiinta: sababta ay ugu janjeerto bulshada halkii ay dibadda u jeesan lahayd.">Al-Shabaab and the jihadist debate: why it bends toward society rather than outward.</small></div><div class="meta"><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.html">Read</a><a href="briefs/summaries/exec-summary-rule-without-recognition-27-nov-2026.pdf" download>PDF</a></div></article>
